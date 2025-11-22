@@ -51,7 +51,7 @@ npm run build
 
 3. Hasil addTask()
 
-   ![screenshot](</screenshot/HasiladdTask().png>)
+   ![screenshot](</screenshot/hasiladdTask().png>)
 
 4. deleteTask(index)
 
@@ -59,7 +59,7 @@ npm run build
 
 5. Hasil deleteTask(index)
 
-   ![screenshot](</screenshot/HasildeleteTask(index).png>)
+   ![screenshot](</screenshot/hasildeleteTask(index).png>)
 
 ### Penjelasan
 
